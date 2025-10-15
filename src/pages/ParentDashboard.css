@@ -1,0 +1,89 @@
+.parent-dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.parent-dashboard h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.parent-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.parent-dashboard th,
+.parent-dashboard td {
+  padding: 14px 16px;
+  text-align: left;
+}
+
+.parent-dashboard th {
+  background: #3498db;
+  color: white;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.parent-dashboard tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.parent-dashboard tr:hover {
+  background: #ecf6fd;
+  transition: 0.3s ease-in-out;
+}
+
+.parent-dashboard td {
+  font-size: 15px;
+  color: #34495e;
+}
+
+@media (max-width: 600px) {
+  .parent-dashboard table,
+  .parent-dashboard thead,
+  .parent-dashboard tbody,
+  .parent-dashboard th,
+  .parent-dashboard td,
+  .parent-dashboard tr {
+    display: block;
+    width: 100%;
+  }
+
+  .parent-dashboard tr {
+    margin-bottom: 15px;
+    background: #fefefe;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  }
+
+  .parent-dashboard td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+
+  .parent-dashboard td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    top: 12px;
+    font-weight: bold;
+    color: #2c3e50;
+  }
+}
